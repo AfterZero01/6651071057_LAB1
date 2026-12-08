@@ -12,5 +12,4 @@ CẤU TRÚC THƯ MỤC:
 - css/style.css       : File định dạng giao diện
 - js/main.js          : File dữ liệu & logic xử lý
 
-HƯỚNG DẪN SỬ DỤNG:
-- Giải nén toàn bộ file DecorHome_Ogani.zip ra một thư mục trên máy tính (Chuột phải -> Extract All...) để chỉnh sửa css/style.css và js/main.js trong VS Code.
+
